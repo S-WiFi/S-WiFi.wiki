@@ -11,6 +11,24 @@ C++ files: `ns-2.35/apps/swifi.{cc,h}`
 ```
 ./install
 ```
+Next, we need to edit `~/.bashrc` and include the required envirionment variables
+```
+# LD_LIBRARY_PATH
+OTCL_LIB=/_yout_ns2_directory_/S-WiFi/otcl-1.14
+NS2_LIB=/_yout_ns2_directory_/S-WiFi/lib
+X11_LIB=/usr/X11R6/lib
+USR_LOCAL_LIB=/usr/local/lib
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$OTCL_LIB:$NS2_LIB:$X11_LIB:$USR_LOCAL_LIB
+# TCL_LIBRARY
+TCL_LIB=/_yout_ns2_directory_/S-WiFi/tcl8.5.10/library
+USR_LIB=/usr/lib
+export TCL_LIBRARY=$TCL_LIB:$USR_LIB
+# PATH
+XGRAPH=/_yout_ns2_directory_/S-WiFi/bin:/_yout_ns2_directory_/S-WiFi/tcl8.5.10/unix:/_yout_ns2_directory_/S-WiFi/tk8.5.10/unix
+#the above two lines beginning from xgraph and ending with unix should come on the same line
+NS=/_yout_ns2_directory_/S-WiFi/ns-2.35/ 
+NAM=/_yout_ns2_directory_/S-WiFi/nam-1.15/ 
+PATH=$PATH:$XGRAPH:$NS:$NAM
 
 ### Afterwards
 
