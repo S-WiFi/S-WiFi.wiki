@@ -11,7 +11,7 @@ C++ files: `ns-2.35/apps/swifi.{cc,h}`
 ```
 ./install
 ```
-Next, we need to edit `~/.bashrc` and include the required envirionment variables
+After the installation completes, we need to edit `~/.bashrc` and include the required envirionment variables.
 ```
 # LD_LIBRARY_PATH
 OTCL_LIB=/_yout_ns2_directory_/S-WiFi/otcl-1.14
