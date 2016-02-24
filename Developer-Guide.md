@@ -50,6 +50,10 @@ If `Makefile.in` etc are modified after your last build, `./configure` is necess
 ```
 Otherwise you can omit this step.
 
+If there is an error message saying "Installation of tcl seems incomplete or can't be found automatically," then you may try the following
+```
+./configure --with-tcl-ver=8.5
+```
 Then a new `Makefile` should be generated. Next, run
 ```
 make
