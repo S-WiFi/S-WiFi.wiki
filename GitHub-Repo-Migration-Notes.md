@@ -19,6 +19,24 @@ So we have migrated S-WiFi's project repo from [alick/S-WiFi] to [S-WiFi/S-WiFi]
         # If you do have local commits on master (This is a bad idea BTW), you want to use instead
         # `git rebase upstream/master`. This could be dangerous so avoid it if possible.
         git reset --hard upstream/master
+1. Now the configuration updates are done. Below are daily workflow with two (or more) remotes.
+
+        # Create a new branch for your development target based on master.
+        git branch my_fancy_feature master
+        # Change to the new branch.
+        git checkout my_fancy_feature
+        # Now edit files, and test.
+        # If tests are OK, commit your changes.
+        git commit -a
+        # Push out local commits to GitHub remote (the one under your_github_id).
+        # If this is the first push of the brand new branch, use
+        git push -u origin my_fancy_feature
+        # Now in GitHub web interface, create a PR (pull request).
+        # Once the PR is merged and the target is done, you can safely remove it.
+        git branch -d my_fancy_feature
+        # Also remove the copy on GitHub remote. (Don't miss out the leading colon!)
+        git push origin :my_fancy_feature
+        # Time to have fun.
 
 
 
